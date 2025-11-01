@@ -1,0 +1,41 @@
+main {
+    min-height: calc(100vh - 160px);
+  }
+
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
+
+.col-md-4 .card {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 300px;
+  max-height: 400px;
+  box-sizing: border-box;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+.card-title {
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  font-size: 0.92rem;
+  line-height: 1.2;
+  margin-top: 0.25rem;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.card-text::-webkit-scrollbar { width: 8px; }
+.card-text::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 4px; }
